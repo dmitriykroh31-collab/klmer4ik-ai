@@ -1,0 +1,8 @@
+{
+  "name": "k1mer4ik-ai-video-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "k1mer4ik AI video generator with a secure Agnes API backend",
+  "scripts": {"start":"node server.js"},
+  "engines": {"node": ">=20"}
+}
