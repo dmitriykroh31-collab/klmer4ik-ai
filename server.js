@@ -4,7 +4,7 @@ const path = require('node:path');
 const PORT = process.env.PORT || 10000;
 const API_KEY = process.env.AGNES_API_KEY;
 const API_BASE = 'https://apihub.agnes-ai.com';
-const PUBLIC_DIR = path.join(__dirname, 'public');
+const PUBLIC_DIR = __dirname
 
 function send(res, code, data, type='application/json; charset=utf-8') {
   res.writeHead(code, {'Content-Type': type, 'Cache-Control':'no-store'});
